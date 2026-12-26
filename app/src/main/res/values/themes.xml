@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.Maknun" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:statusBarColor">#12274f</item>
+        <item name="android:navigationBarColor">#12274f</item>
+    </style>
+</resources>
