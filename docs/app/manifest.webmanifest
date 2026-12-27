@@ -1,0 +1,16 @@
+{
+  "name": "مَكنون — المصحف الشريف كاملًا دون إنترنت",
+  "short_name": "مَكنون",
+  "description": "المصحف الشريف بصفحاته مع التفسير والبحث والتلاوة، يعمل دون إنترنت. صدقة جارية لروح الحاج حسن عجمي وحرمه.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#0d1a36",
+  "theme_color": "#12274f",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
