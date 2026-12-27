@@ -1,0 +1,47 @@
+{
+  "name": "maknun-desktop",
+  "version": "1.0.0",
+  "private": true,
+  "author": "Mustafa Ajami",
+  "description": "مَكنون — المصحف الشريف كاملًا دون إنترنت لويندوز",
+  "main": "main.cjs",
+  "scripts": {
+    "build:web": "node scripts/build-web.mjs",
+    "start": "npm run build:web && electron .",
+    "dist": "npm run build:web && electron-builder --win nsis --x64"
+  },
+  "devDependencies": {
+    "electron": "^42.0.0",
+    "electron-builder": "^26.0.0"
+  },
+  "build": {
+    "appId": "com.mustafaajami.maknun.desktop",
+    "productName": "مَكنون",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "main.cjs",
+      "assets/**/*",
+      "www/**/*",
+      "package.json"
+    ],
+    "win": {
+      "icon": "assets/app.ico",
+      "executableName": "Maknun",
+      "target": [
+        "nsis"
+      ]
+    },
+    "nsis": {
+      "artifactName": "Maknun-Windows-Setup.exe",
+      "installerIcon": "assets/app.ico",
+      "uninstallerIcon": "assets/app.ico",
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "مَكنون"
+    }
+  }
+}

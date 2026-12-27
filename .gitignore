@@ -31,3 +31,8 @@ captures/
 # OS generated files
 .DS_Store
 Thumbs.db
+
+# Desktop Electron build artifacts
+desktop/node_modules/
+desktop/www/
+desktop/release/
